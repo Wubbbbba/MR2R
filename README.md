@@ -2,7 +2,7 @@
 
 This repository provides the code and evaluation records for Mixed-Noise Recorrupted-to-Recorrupted (MR2R). It contains DnCNN-17 training sources, observation manifests, sequential batch normalization (BN) calibration, evaluation code and per-image measurements. The companion release asset is **MR2R-models-v1.0.0.zip**. Obtain the [DIV2K training and validation images](https://data.vision.ee.ethz.ch/cvl/DIV2K/) separately.
 
-For evaluation with the published weights, extract `MR2R-code.zip` and `MR2R-models-v1.0.0.zip` into the same parent directory. Run the commands below from `MR2R/`, with the model files in `../MR2R-models-v1.0.0/`.
+Clone this repository and extract `MR2R-models-v1.0.0.zip` into the same parent directory as the repository. Run the commands below from `MR2R/`, with the model files in `../MR2R-models-v1.0.0/`.
 
 ## Figures
 
