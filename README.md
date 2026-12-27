@@ -1,6 +1,6 @@
 # Mixed-Noise Recorrupted-to-Recorrupted: Self-Supervised Image Denoising via Mean Transfer
 
-This repository provides the code and evaluation records for Mixed-Noise Recorrupted-to-Recorrupted (MR2R). It contains DnCNN-17 training sources, observation manifests, sequential batch normalization (BN) calibration, evaluation code and per-image measurements. The companion release asset is **MR2R-models-v1.0.0.zip**. Obtain the [DIV2K training and validation images](https://data.vision.ee.ethz.ch/cvl/DIV2K/) separately. No dataset download is triggered by these scripts.
+This repository provides the code and evaluation records for Mixed-Noise Recorrupted-to-Recorrupted (MR2R). It contains DnCNN-17 training sources, observation manifests, sequential batch normalization (BN) calibration, evaluation code and per-image measurements. The companion release asset is **MR2R-models-v1.0.0.zip**. Obtain the [DIV2K training and validation images](https://data.vision.ee.ethz.ch/cvl/DIV2K/) separately.
 
 For evaluation with the published weights, extract `MR2R-code.zip` and `MR2R-models-v1.0.0.zip` into the same parent directory. Run the commands below from `MR2R/`, with the model files in `../MR2R-models-v1.0.0/`.
 
@@ -22,7 +22,7 @@ The editable source and compiled diagram for Figure 1 are in `results/figures/Fi
 
 For each observation, J denotes the number of predictions averaged by the proposed method. All reported mixed- and single-noise self-supervised candidates use J = 30. Each supervised reference uses a single pass. The main comparison uses the epoch-600 checkpoint for every model. Layerwise BN calibration uses training inputs only, with perturbed observations for the candidates, original noisy observations for supervision and masked observations for Noise2Self.
 
-The release contains two model indexes. MODEL_INDEX.csv lists the 78 core networks. NOISE2SELF_INDEX.csv lists the six baselines. Use **calibrated.pt** with 25 disjoint masks for Noise2Self. Layerwise calibration used one masked crop per noisy training image. Each GROUP.json in noise2self/ reports masked_bn25 for the main comparison and original_masked25 for the BN statistics saved at epoch 600. Each pixel comes from its masked pass. The candidate models use 30 independent perturbations of a shared observation, followed by averaging and clipping. The 60 mixed-noise networks transfer unchanged to Kodak24 and CBSD68. See examples.csv for full-image metrics and crop origins for main Figures 2–4 and Supplementary Figures 4 and 5.
+MODEL_INDEX.csv lists the 78 core networks. NOISE2SELF_INDEX.csv lists the six baselines. Use **calibrated.pt** with 25 disjoint masks for Noise2Self. Layerwise calibration used one masked crop per noisy training image. Each GROUP.json in noise2self/ reports masked_bn25 for the main comparison and original_masked25 for the BN statistics saved at epoch 600. Each pixel comes from its masked pass. The candidate models use 30 independent perturbations of a shared observation, followed by averaging and clipping. The 60 mixed-noise networks transfer unchanged to Kodak24 and CBSD68. See examples.csv for full-image metrics and crop origins for main Figures 2–4 and Supplementary Figures 4 and 5.
 
 Run these checks before evaluation. The first two read stored measurements and source digests. The third also loads 12 Noise2Self snapshots on CPU.
 
@@ -44,11 +44,11 @@ For the paired original BN column in Supplementary Table 11, append --original-b
 CUDA_VISIBLE_DEVICES=0 python calibrate_masked.py pg_quarter --models ../MR2R-models-v1.0.0 --images "$TRAIN" --output work/pg_quarter_rebuilt.pt
 ~~~
 
-The script checks the observation hashes, crop and masked-input digests and layerwise moments against noise2self/GROUP_bn.json. It keeps learned parameters fixed. Use the checkpoint from `calibrate_masked.py` to inspect the recomputed BN statistics. For evaluation, point `replay_masked.py --models` to the extracted model release. The replay script verifies the checkpoint hash and metadata against the release records. The scripts in `src/comparisons/inference/` document the Noise2Self comparisons of direct and masked inference with different BN statistics. The published crop locations and scores are in `examples.csv`.
+The script checks the observation hashes, crop and masked-input digests and layerwise moments against noise2self/GROUP_bn.json. It keeps learned parameters fixed. Use the checkpoint from `calibrate_masked.py` to inspect the recomputed BN statistics. For evaluation, point `replay_masked.py --models` to the extracted model release. The replay script verifies the checkpoint hash and metadata against the release records. The published crop locations and scores are in `examples.csv`.
 
 ### Noise2Self training on DIV2K
 
-Training requires the source code and DIV2K images. The six runs use Linux, one NVIDIA A30 per run and PyTorch `2.4.0a0+f70bd71a48.nv24.06` (NVIDIA PyTorch 24.06). The 900 noisy images are held in host memory for one setting at a time (64 GiB host RAM recommended).
+The six runs use Linux, one NVIDIA A30 per run and PyTorch `2.4.0a0+f70bd71a48.nv24.06` (NVIDIA PyTorch 24.06). The 900 noisy images are held in host memory for one setting at a time (64 GiB host RAM recommended).
 
 The dataset root contains `DIV2K_train_HR/0001.png` through `0800.png` and `DIV2K_valid_HR/0801.png` through `0900.png`. The alternative validation directory name is `validation_HR_full`.
 
@@ -97,7 +97,7 @@ python summarize.py
 cd ../../..
 ~~~
 
-Preparation fingerprints the six Python helpers present at this stage. Copy the two worker scripts only after preparation. The worker uses 30 draws, saves scores and locks the choices before computing reference metrics. The results distinguish transfer with the DIV2K scale from selection on the noisy images of each dataset.
+Copy `external.py` and `summarize.py` after `prepare_external.py` records the SHA-256 hashes of the six setup scripts. The worker uses 30 draws, saves scores and locks the choices before computing reference metrics. The results distinguish transfer with the DIV2K scale from selection on the noisy images of each dataset.
 
 ## Start with the published measurements
 
@@ -110,7 +110,7 @@ python results/plot.py
 python verify_release.py --models ../MR2R-models-v1.0.0
 ```
 
-The first check recomputes model averages from 7,800 rows, verifies the selected scales, and repeats 10,000 paired bootstrap draws per mixed setting. The optional check verifies both weight digests and strictly loads all 156 snapshots for a small CPU forward pass. These are the 78 core networks. The six Noise2Self baselines bring the total to 84 networks.
+The first check recomputes model averages from 7,800 rows, verifies the selected scales, and repeats 10,000 paired bootstrap draws per mixed setting. The optional check verifies both weight digests and strictly loads all 156 snapshots for a small CPU forward pass. The 84 models include 78 core networks and six Noise2Self baselines.
 
 | File | Use |
 | --- | --- |
@@ -146,7 +146,7 @@ CUDA_VISIBLE_DEVICES=0 python evaluate.py --models "$MODELS" --validation "$VALI
 CUDA_VISIBLE_DEVICES=0 python evaluate.py --models "$MODELS" --validation "$VALID" --group poisson --tag a030 --output work/poisson_a030.csv
 ```
 
-The core evaluation uses the calibrated weights from epoch 600. Each self-supervised candidate averages 30 predictions from independent perturbations of the same observation. The score uses the squared norm of the mean prediction and the mean of 30 matched prediction–target inner products. The replay computes each product directly. Accumulating partial sums can change the last few digits. Single-noise replay uses two random streams and batches of four images.
+The core evaluation uses the calibrated weights from epoch 600. Each self-supervised candidate averages 30 predictions from independent perturbations of the same observation. The score uses the squared norm of the mean prediction and the mean of 30 matched prediction–target inner products. The replay computes each product directly. Single-noise replay uses two random streams and batches of four images.
 
 Compute $Q$ and MSE before clipping. For PSNR and SSIM, clip the mean prediction to $[0,1]$ and average the per-image metrics. Each supervised reference uses one forward pass. We compared prediction budgets using mean clipped PSNR on DIV2K validation images and retained $J=30$. At this budget, the candidate with the lowest mean $Q$ is selected using only noisy validation images.
 
@@ -170,7 +170,7 @@ CUDA_VISIBLE_DEVICES=0 python stage.py pg_quarter
 
 Use **gp_stage.py** for GP, for example `CUDA_VISIBLE_DEVICES=0 python gp_stage.py gp_base`. It logs FP32 retries for nonfinite forward losses. Use the **gg** variant of prepare_run.py with a new destination path that does not yet exist for GG and run stage.py with gg_quarter or gg_base. Each invocation schedules the supervised reference and nine candidates. Both variants use the same workspace layout.
 
-For single-noise training in the pggp workspace, run both queue slots. The example uses two GPUs, one slot per visible device. Substitute gamma for poisson as needed. For gaussian change to the gaussian_run subdirectory first. The 600-epoch entry point imports helpers from train.py. Its own schedule and batch size control the experiment.
+For single-noise training in the pggp workspace, run both queue slots. The example uses two GPUs, one slot per visible device. Substitute gamma for poisson as needed. For gaussian change to the gaussian_run subdirectory first. The 600-epoch entry point imports helpers from train.py.
 
 ```bash
 cd "$RUN/single_noise"
