@@ -1,0 +1,16 @@
+{
+  "gg_quarter": {
+    "torch": "2.4.0a0+f70bd71a48.nv24.06",
+    "manifest": "43561c741272ac7fb8f1af3c1c719edb463e648d717cb5fdddcfca338b51fa21",
+    "train_sha256": "a2e7bbde1b36bdb9ee28eb9ceb80b94420618fb113dad2321d701129afdc9360",
+    "reference_torch": "2.5.1",
+    "bn_crops": "b0465c28ae3454aa96d255b5ea5371d9e815388d5729e4e843162a397e9fd95e"
+  },
+  "gg_base": {
+    "torch": "2.4.0a0+f70bd71a48.nv24.06",
+    "manifest": "cecda53168943db5adaee7815d773ed8019b3cd06f659b4efb5b5966f74303b6",
+    "train_sha256": "a20e494a2e4de2108026ff9ba930b664b2726c36d1ee3c31cfc23742d1ca5bb1",
+    "reference_torch": "2.5.1",
+    "bn_crops": "0be6059ee750c5b2c83851ae4503f78807727f0b559da3f66c75d30ae0c18802"
+  }
+}

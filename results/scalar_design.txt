@@ -1,0 +1,45 @@
+Technical note in LaTeX notation. Equation labels refer to Supplementary Section 5.
+
+\subsection{Candidate perturbation scales and interval coverage}\label{note:scale-grid}
+The interval $[\tau_L,\tau_U]$ derived from $N^\star$ provides a theoretical reference for choosing candidate perturbation scales. For each setting, the scalar risk minimum, the spacing and the extensions in Table~\ref{note:grids} specify nine candidates. We evaluate all nine at $J=30$ and select the scale with the lowest mean $Q$ on noisy validation images.
+
+The scalar law samples an image uniformly and then a scalar RGB entry uniformly in that image. Thus each image has equal weight. Write $\mu=\E Y$ and $q_Y=\E Y^2$. Conditional variances and moment inversion give
+\[
+\begin{array}{c|c|c}
+ &\Var(Y\mid X=x)&m_2\\ \hline
+ \mathrm{PG}&\gamma x+\sigma^2&q_Y-\gamma\mu-\sigma^2\\
+ \mathrm{GG}&x^2/\ell+\sigma^2&(q_Y-\sigma^2)/(1+1/\ell)\\
+ \mathrm{GP}&x^2/\ell+\gamma x&(q_Y-\gamma\mu)/(1+1/\ell)
+\end{array}
+\]
+For GP this uses $\E[\gamma S\mid X]+\Var(S\mid X)$ from the conditional count law. These moment identities follow from $\E[Y\mid X]=X$. The moments alone do not specify $A,H,C$.
+
+\paragraph{Estimation.}
+We compute the first two raw moments of each full noisy training image. We also sample 4096 scalar entries with replacement per image, splitting them into two streams of 2048 entries. The index seed is $2026120700+i$ for training image $i$. Each stream uses its own standardized perturbations (seeds 2026120703 and 2026120704), reused across scales. In each stream, split the 800 image indices into halves by the same NumPy permutation with seed 2026120701. On one half replace $A,H,C$ in~\eqref{supp:laplace} by empirical means over the sampled pairs. The exponents in that equation correspond to $n=800$ independent draws from this empirical pair law. On the other half estimate $q_Y,m_2$ by equal-image averaging and the table above. Insert these estimates into~\eqref{supp:rj} with the scalar variance term $\tau^2/5$ for this grid calculation, swap the halves and average the two risks. Finally average the streams. The two folds estimate pair and test moments separately at each scale. Pooled statistics determine the search grid and integration scale. Both streams use the same training images.
+
+The calculation uses double precision and 80 Gauss--Legendre nodes on $[0,120/\{n(\widehat q_Y+\tau^2)\}]$, with the pooled moment used for this numerical scale. GG uses $32\times32$ target nodes in the scalar scan. A check at half, once and twice the scan center uses 120 nodes, an upper multiplier of 180 and, in GG, $64\times64$ target nodes. These checks measure sensitivity to the integration settings at the three scales. The GG denoisers use $24\times24$ nodes for training and scoring.
+
+\paragraph{Scale search and candidate grids.}
+Set $r=(\widehat q_Y-\widehat m_2)^{1/2}$ using the pooled moments. All six estimated variances were positive. Evaluate $\tau_i=r\,2^{i/32}$ for $i=-64,-60,\ldots,64$. Extend by four index units on the side where the current minimum is within 32 units of an endpoint, up to eight extensions. At the resulting coarse minimum $i_0$, evaluate all integers from $i_0-4$ to $i_0+4$. Let $i_*$ minimize the resulting values and $c_{\rm scan}=\tau_{i_*}$. The scalar records also contain checks at $i_*\pm32$. There are 41 distinct recorded abscissae in each setting. The coarse spacing is one eighth of an octave.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Two-level design. $r$ is the estimated noise scale, $c_{\rm scan}$ is the scale attaining the lowest scanned estimate and $a$ is $c_{\rm scan}$ rounded to the nearest hundredth. The central block is $a-h,a,a+h,a+2h,a+3h$. The remaining columns give the additional points directly.}\label{note:grids}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrl}
+\toprule
+Setting & $r$ & $c_{\rm scan}$ & $a$ & $h$ & Left & Right additions\\
+\midrule
+PG 1 & .20618 & .08669 & .09 & .02 & .04 & .20,\ .31,\ .46\\
+GG 1 & .17941 & .08778 & .09 & .02 & .03 & .19,\ .27,\ .40\\
+GP 1 & .20844 & .11614 & .12 & .02 & .04 & .23,\ .32,\ .47\\
+PG 2 & .41236 & .22976 & .23 & .04 & .14 & .45,\ .63,\ .92\\
+GG 2 & .35881 & .23776 & .24 & .04 & .10 & .43,\ .58,\ .80\\
+GP 2 & .41688 & .34304 & .34 & .05 & .22 & .56,\ .71,\ .93\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For example, PG at level 1 uses $\{.04,.07,.09,.11,.13,.15,.20,.31,.46\}$. Each rounded anchor has the smallest mean scalar estimate among the nine direct evaluations for its setting. The left extension may fall below the smallest scanned scale, so the added points are evaluated directly. Table~\ref{note:grids} specifies the spacing and four additional scales for each setting.
+
+For GG at level 2 the stream minima are $0.22768$ and $0.24296$. For PG at level 1, the two streams yielded risk estimates of $0.05363$ and $0.07867$ at $\tau=0.04$. Refining the quadrature at $c_{\rm scan}/2$, $c_{\rm scan}$ and $2c_{\rm scan}$ changed the mean risk estimate by at most $4.17\times 10^{-14}$. High variability in a small-scale region is consistent with the PG conditional variance formula. At the three numerical checks described above, the maximum absolute change in the GG scalar risk was $5.02\times 10^{-6}$ at level 1 and $7.63\times 10^{-6}$ at level 2.

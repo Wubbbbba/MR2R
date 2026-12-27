@@ -1,0 +1,3758 @@
+{
+  "pg_quarter": {
+    "manifest_sha256": "2992de8b52424bad9a5a4e767b91ef010f761c70f23d49fa7f90d5609a3e424c",
+    "grid": [
+      0.04,
+      0.07,
+      0.09,
+      0.11,
+      0.13,
+      0.15,
+      0.2,
+      0.31,
+      0.46
+    ],
+    "models": {
+      "supervised": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "supervised",
+          "tau": null,
+          "seed": 0,
+          "manifest_sha256": "2992de8b52424bad9a5a4e767b91ef010f761c70f23d49fa7f90d5609a3e424c",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "da898cbb50e6d3abecf34230a29cfd8a6c1e2eea15b721a1e3c37bd919c8ae53"
+      },
+      "tau004": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.04,
+          "seed": 0,
+          "manifest_sha256": "2992de8b52424bad9a5a4e767b91ef010f761c70f23d49fa7f90d5609a3e424c",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "24a8997fee8d8aee73801a6cc78051c74645c654b8181212d232d41ffdbf0a8e"
+      },
+      "tau007": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.07,
+          "seed": 0,
+          "manifest_sha256": "2992de8b52424bad9a5a4e767b91ef010f761c70f23d49fa7f90d5609a3e424c",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "712449e31a25c9033c563d6f416d72fa89b20a140a0f0eb634e443e79ca329fa"
+      },
+      "tau009": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.09,
+          "seed": 0,
+          "manifest_sha256": "2992de8b52424bad9a5a4e767b91ef010f761c70f23d49fa7f90d5609a3e424c",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "fdbfbc007ddb16a4e4df03dd1d40ed28aab57eb194a4db05bf93a00036dab772"
+      },
+      "tau011": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.11,
+          "seed": 0,
+          "manifest_sha256": "2992de8b52424bad9a5a4e767b91ef010f761c70f23d49fa7f90d5609a3e424c",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "45a99461d5c0c84c8100b7abf0781d06bbab318a7fa18e8c5033a03dddd5cd18"
+      },
+      "tau013": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.13,
+          "seed": 0,
+          "manifest_sha256": "2992de8b52424bad9a5a4e767b91ef010f761c70f23d49fa7f90d5609a3e424c",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "d9cd5d738f910d96c87c56d2122d4ab4645c64e6e28b2d6ef8d20b0eb0936717"
+      },
+      "tau015": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.15,
+          "seed": 0,
+          "manifest_sha256": "2992de8b52424bad9a5a4e767b91ef010f761c70f23d49fa7f90d5609a3e424c",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "438b705721f3356c0788ddc5b271bab43c86e647506c428fe8a28a3357d617b2"
+      },
+      "tau020": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.2,
+          "seed": 0,
+          "manifest_sha256": "2992de8b52424bad9a5a4e767b91ef010f761c70f23d49fa7f90d5609a3e424c",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "8045f098c84b779712c3bab02b67f080ff573b829fb2be03319a1209c1556dbc"
+      },
+      "tau031": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.31,
+          "seed": 0,
+          "manifest_sha256": "2992de8b52424bad9a5a4e767b91ef010f761c70f23d49fa7f90d5609a3e424c",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "5a4ed68305ca67080f9e8c9f06ea6a8d831af1f82c0681f09b7de7cfb6e78483"
+      },
+      "tau046": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.46,
+          "seed": 0,
+          "manifest_sha256": "2992de8b52424bad9a5a4e767b91ef010f761c70f23d49fa7f90d5609a3e424c",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "8d18781c49eeeb88b4ed20d72f53e2b80a25d181411ebed14d14f3dc6c10f975"
+      }
+    }
+  },
+  "gp_quarter": {
+    "manifest_sha256": "c0843492490e4f382aa5d5f22fcc0ec2a1e2c6f11dece9a566ee0a5640a95c10",
+    "grid": [
+      0.04,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.23,
+      0.32,
+      0.47
+    ],
+    "models": {
+      "supervised": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "supervised",
+          "tau": null,
+          "seed": 0,
+          "manifest_sha256": "c0843492490e4f382aa5d5f22fcc0ec2a1e2c6f11dece9a566ee0a5640a95c10",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "ed5aeb684ff3f38ee40a8ceae2a9584e167df954e89adb16a08c0a3eb33dc25d"
+      },
+      "tau004": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.04,
+          "seed": 0,
+          "manifest_sha256": "c0843492490e4f382aa5d5f22fcc0ec2a1e2c6f11dece9a566ee0a5640a95c10",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "e44baf0e5d95e01764976ad1de0ccd53845486da0554ecec4cba1e4f6a4aaee4"
+      },
+      "tau010": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.1,
+          "seed": 0,
+          "manifest_sha256": "c0843492490e4f382aa5d5f22fcc0ec2a1e2c6f11dece9a566ee0a5640a95c10",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "b6be7fd2ea2b3156237456d52dac8c0ef8261fee83c5bea23f633b4d820c82a1"
+      },
+      "tau012": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.12,
+          "seed": 0,
+          "manifest_sha256": "c0843492490e4f382aa5d5f22fcc0ec2a1e2c6f11dece9a566ee0a5640a95c10",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "2b5e3992ca44cb46ea80d4f71a6d97fac2a7c747e487e6415acb5cdc50e22c68"
+      },
+      "tau014": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.14,
+          "seed": 0,
+          "manifest_sha256": "c0843492490e4f382aa5d5f22fcc0ec2a1e2c6f11dece9a566ee0a5640a95c10",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "37b44bd574990578764d9e0083b8faecaa45fd7b7f311ac60478dc41b37ab9d4"
+      },
+      "tau016": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.16,
+          "seed": 0,
+          "manifest_sha256": "c0843492490e4f382aa5d5f22fcc0ec2a1e2c6f11dece9a566ee0a5640a95c10",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "951e6d429338c00899997d51ecaf5d046d8c8bf15089cf99a2431ef3756ebf44"
+      },
+      "tau018": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.18,
+          "seed": 0,
+          "manifest_sha256": "c0843492490e4f382aa5d5f22fcc0ec2a1e2c6f11dece9a566ee0a5640a95c10",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "37e22d0563530ad6bce7850aa132d2f079004e54da59025fab7c254d9549f630"
+      },
+      "tau023": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.23,
+          "seed": 0,
+          "manifest_sha256": "c0843492490e4f382aa5d5f22fcc0ec2a1e2c6f11dece9a566ee0a5640a95c10",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "b1b863431b24c3f2e83393c563276fa41dec4fa8afcccd3ff0d8f54ebe078ce5"
+      },
+      "tau032": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.32,
+          "seed": 0,
+          "manifest_sha256": "c0843492490e4f382aa5d5f22fcc0ec2a1e2c6f11dece9a566ee0a5640a95c10",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "2ff4eaf6988557b64f863e9275c8d00555dd17b47c916e9889304d6bd06b77ed"
+      },
+      "tau047": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.47,
+          "seed": 0,
+          "manifest_sha256": "c0843492490e4f382aa5d5f22fcc0ec2a1e2c6f11dece9a566ee0a5640a95c10",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "e8ff72a6cb31db4b179d55c97950184f582131fc7f74d5f8f8b65b697a5cd867"
+      }
+    }
+  },
+  "pg_base": {
+    "manifest_sha256": "8ab56c5339ced83b815e0f7b876b5982f65e2b1ecca727b1a16aaa9e60781b8e",
+    "grid": [
+      0.14,
+      0.19,
+      0.23,
+      0.27,
+      0.31,
+      0.35,
+      0.45,
+      0.63,
+      0.92
+    ],
+    "models": {
+      "supervised": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "supervised",
+          "tau": null,
+          "seed": 0,
+          "manifest_sha256": "8ab56c5339ced83b815e0f7b876b5982f65e2b1ecca727b1a16aaa9e60781b8e",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "37e68de8724dbd3d1bd8fb5412e6b45c40ec75901cb6146296242287c0293aec"
+      },
+      "tau014": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.14,
+          "seed": 0,
+          "manifest_sha256": "8ab56c5339ced83b815e0f7b876b5982f65e2b1ecca727b1a16aaa9e60781b8e",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "4345857279dca70cda6d4731702a46421152e620a0607a7b76a2c50634708427"
+      },
+      "tau019": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.19,
+          "seed": 0,
+          "manifest_sha256": "8ab56c5339ced83b815e0f7b876b5982f65e2b1ecca727b1a16aaa9e60781b8e",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "5860161540dc919c97d612ea21181696deab430bdfeafc7ac35f215dd691ceb5"
+      },
+      "tau023": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.23,
+          "seed": 0,
+          "manifest_sha256": "8ab56c5339ced83b815e0f7b876b5982f65e2b1ecca727b1a16aaa9e60781b8e",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "b696953647359ab3180f9acb96948bef913c0473c6ea0bb3838ded2effd382cd"
+      },
+      "tau027": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.27,
+          "seed": 0,
+          "manifest_sha256": "8ab56c5339ced83b815e0f7b876b5982f65e2b1ecca727b1a16aaa9e60781b8e",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "3705fd52a84459b4e50d35984b6be1166a43dc81b94c1426a458c79c4a056881"
+      },
+      "tau031": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.31,
+          "seed": 0,
+          "manifest_sha256": "8ab56c5339ced83b815e0f7b876b5982f65e2b1ecca727b1a16aaa9e60781b8e",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "d9b10abe35494dbd16e7fcc0133f03c3b24e10fda58d487eb4411136f2decb1b"
+      },
+      "tau035": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.35,
+          "seed": 0,
+          "manifest_sha256": "8ab56c5339ced83b815e0f7b876b5982f65e2b1ecca727b1a16aaa9e60781b8e",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "2ea8c96073df80b9062f5616c8cdca406ed8c42e0e46f9e4223044833372e395"
+      },
+      "tau045": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.45,
+          "seed": 0,
+          "manifest_sha256": "8ab56c5339ced83b815e0f7b876b5982f65e2b1ecca727b1a16aaa9e60781b8e",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "f8153effaf23562c6974b073b973667e0e10e1de37e42d1e0538edb777f8d154"
+      },
+      "tau063": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.63,
+          "seed": 0,
+          "manifest_sha256": "8ab56c5339ced83b815e0f7b876b5982f65e2b1ecca727b1a16aaa9e60781b8e",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "e482216c98d6f2036f9d49e063950f91aea9a4386a346781a438d475aa50587f"
+      },
+      "tau092": {
+        "configuration": {
+          "kind": "pg",
+          "mode": "self",
+          "tau": 0.92,
+          "seed": 0,
+          "manifest_sha256": "8ab56c5339ced83b815e0f7b876b5982f65e2b1ecca727b1a16aaa9e60781b8e",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "pg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "dd4e340b6f24296af83ecf6362714587e86b23fcf50f4bd6e7e617aca046ee8a"
+      }
+    }
+  },
+  "gp_base": {
+    "manifest_sha256": "e26e44c58a8c2558455b02c46fc830066a1858cb71c2c40477d65310cd8f5db6",
+    "grid": [
+      0.22,
+      0.29,
+      0.34,
+      0.39,
+      0.44,
+      0.49,
+      0.56,
+      0.71,
+      0.93
+    ],
+    "models": {
+      "supervised": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "supervised",
+          "tau": null,
+          "seed": 0,
+          "manifest_sha256": "e26e44c58a8c2558455b02c46fc830066a1858cb71c2c40477d65310cd8f5db6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "029df52cc26e10d0e0d0c3105637c1ca30dc48562114f7684e58fba215cf04ac"
+      },
+      "tau022": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.22,
+          "seed": 0,
+          "manifest_sha256": "e26e44c58a8c2558455b02c46fc830066a1858cb71c2c40477d65310cd8f5db6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "e10632fb8c45dff043c6f08e606121d55fa3b06535ed1d1959bb45673f93e14e"
+      },
+      "tau029": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.29,
+          "seed": 0,
+          "manifest_sha256": "e26e44c58a8c2558455b02c46fc830066a1858cb71c2c40477d65310cd8f5db6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "b4e871d4ced26e6087328af7036b8450c8a40e90cf9e94a397775d917a73f2dc"
+      },
+      "tau034": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.34,
+          "seed": 0,
+          "manifest_sha256": "e26e44c58a8c2558455b02c46fc830066a1858cb71c2c40477d65310cd8f5db6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "54ba03262986fd4128c75aa9cab561efd35b93d178d1d3db1a7f8607ef20a6d7"
+      },
+      "tau039": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.39,
+          "seed": 0,
+          "manifest_sha256": "e26e44c58a8c2558455b02c46fc830066a1858cb71c2c40477d65310cd8f5db6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "6f2879fa4137be8f416617c950677809a758eed26c5d14a05c2e187d5ebff55a"
+      },
+      "tau044": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.44,
+          "seed": 0,
+          "manifest_sha256": "e26e44c58a8c2558455b02c46fc830066a1858cb71c2c40477d65310cd8f5db6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "bd126fb68ac495d19e4673813aff0425a270af30d42372f448305ffd7a3f337b"
+      },
+      "tau049": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.49,
+          "seed": 0,
+          "manifest_sha256": "e26e44c58a8c2558455b02c46fc830066a1858cb71c2c40477d65310cd8f5db6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "e4e7c182771eff394ecd02902201c662add1a6a4ff85398dd6d8703a3794ca8e"
+      },
+      "tau056": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.56,
+          "seed": 0,
+          "manifest_sha256": "e26e44c58a8c2558455b02c46fc830066a1858cb71c2c40477d65310cd8f5db6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "4179da1be146640c1b8560a4a51af32c96bdb06fd64543eb1196a6a6b9d17d76"
+      },
+      "tau071": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.71,
+          "seed": 0,
+          "manifest_sha256": "e26e44c58a8c2558455b02c46fc830066a1858cb71c2c40477d65310cd8f5db6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "b7ee75b96dc24511edf6a2c261d9be8be16f8c277e1c4690bb984b06276ebf2d"
+      },
+      "tau093": {
+        "configuration": {
+          "kind": "gp",
+          "mode": "self",
+          "tau": 0.93,
+          "seed": 0,
+          "manifest_sha256": "e26e44c58a8c2558455b02c46fc830066a1858cb71c2c40477d65310cd8f5db6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "677549a940dc116970f7989032a3f59f8ea32b5adc28181847b700d97f0d2fe2",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.4.0a0+f70bd71a48.nv24.06",
+          "group": "gp_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "b130b166004b4e46ad59968d46d33576f5e765e534614c30a1ef19abc2eaeb9b"
+      }
+    }
+  },
+  "gg_quarter": {
+    "manifest_sha256": "43561c741272ac7fb8f1af3c1c719edb463e648d717cb5fdddcfca338b51fa21",
+    "grid": [
+      0.03,
+      0.07,
+      0.09,
+      0.11,
+      0.13,
+      0.15,
+      0.19,
+      0.27,
+      0.4
+    ],
+    "models": {
+      "supervised": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "supervised",
+          "tau": null,
+          "seed": 0,
+          "manifest_sha256": "43561c741272ac7fb8f1af3c1c719edb463e648d717cb5fdddcfca338b51fa21",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "fc2087b8122a1530a25947c3f031568a47057dcc95c94ef20e867b2c5c27c090"
+      },
+      "tau003": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.03,
+          "seed": 0,
+          "manifest_sha256": "43561c741272ac7fb8f1af3c1c719edb463e648d717cb5fdddcfca338b51fa21",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "f3282bc7a02fd8673965d423d0178ba9ce7dc92c864ad21dc7164ccf60a6a982"
+      },
+      "tau007": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.07,
+          "seed": 0,
+          "manifest_sha256": "43561c741272ac7fb8f1af3c1c719edb463e648d717cb5fdddcfca338b51fa21",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "7112c8fda2036d2621147b72ad3e1669e23331c9102c701b51dce417bd6fb09a"
+      },
+      "tau009": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.09,
+          "seed": 0,
+          "manifest_sha256": "43561c741272ac7fb8f1af3c1c719edb463e648d717cb5fdddcfca338b51fa21",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "a7829556642d32c82054b6825757eae13fb96b3e9caa23f2c4f3cffa02a36028"
+      },
+      "tau011": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.11,
+          "seed": 0,
+          "manifest_sha256": "43561c741272ac7fb8f1af3c1c719edb463e648d717cb5fdddcfca338b51fa21",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "4f9ccfe4eab4adbcfa5dbf2e3da318cfaf1797c3c70e49a5d66459d59f219532"
+      },
+      "tau013": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.13,
+          "seed": 0,
+          "manifest_sha256": "43561c741272ac7fb8f1af3c1c719edb463e648d717cb5fdddcfca338b51fa21",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "af7be960d07d6f2604c71c8701723b3c0986073af634d68b83244e393a7a175d"
+      },
+      "tau015": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.15,
+          "seed": 0,
+          "manifest_sha256": "43561c741272ac7fb8f1af3c1c719edb463e648d717cb5fdddcfca338b51fa21",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "1c4b5a9880681f00e743859eaf67bba98c82746d6fe95edaff80b2f7f93a22c1"
+      },
+      "tau019": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.19,
+          "seed": 0,
+          "manifest_sha256": "43561c741272ac7fb8f1af3c1c719edb463e648d717cb5fdddcfca338b51fa21",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "dd7bf3edab5798cd56c3ff341cf14af40f1523e1c1e6da52a7000b74cc293362"
+      },
+      "tau027": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.27,
+          "seed": 0,
+          "manifest_sha256": "43561c741272ac7fb8f1af3c1c719edb463e648d717cb5fdddcfca338b51fa21",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "551fa5965e08f8bd6bc127eb8fb75df9b4ba1f253df0d885c5a51c594146935a"
+      },
+      "tau040": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.4,
+          "seed": 0,
+          "manifest_sha256": "43561c741272ac7fb8f1af3c1c719edb463e648d717cb5fdddcfca338b51fa21",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.0625,
+            "sigma": 0.125,
+            "ell": 16
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_quarter",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "233c0860801298034f3f40867eeb07ef89b981cee99b4cf81a4aa6eb2a31dace"
+      }
+    }
+  },
+  "gg_base": {
+    "manifest_sha256": "cecda53168943db5adaee7815d773ed8019b3cd06f659b4efb5b5966f74303b6",
+    "grid": [
+      0.1,
+      0.2,
+      0.24,
+      0.28,
+      0.32,
+      0.36,
+      0.43,
+      0.58,
+      0.8
+    ],
+    "models": {
+      "supervised": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "supervised",
+          "tau": null,
+          "seed": 0,
+          "manifest_sha256": "cecda53168943db5adaee7815d773ed8019b3cd06f659b4efb5b5966f74303b6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "bb94f706e093bb84d860c2a5a6e7c0741390d4cbe0bef750cf61b967bbb61227"
+      },
+      "tau010": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.1,
+          "seed": 0,
+          "manifest_sha256": "cecda53168943db5adaee7815d773ed8019b3cd06f659b4efb5b5966f74303b6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "7b8461bb3509dffdf09f5de182beeda982c49e89dfa14476c717864536b4b515"
+      },
+      "tau020": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.2,
+          "seed": 0,
+          "manifest_sha256": "cecda53168943db5adaee7815d773ed8019b3cd06f659b4efb5b5966f74303b6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "57f95e0a0957b0fecb6e7b7885231e5c358aa94c59eb546d5f46b3a12914e498"
+      },
+      "tau024": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.24,
+          "seed": 0,
+          "manifest_sha256": "cecda53168943db5adaee7815d773ed8019b3cd06f659b4efb5b5966f74303b6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "f6e004affabeeb638addaa12466a9e41338c1de952b2851848e2ca31b8488ad2"
+      },
+      "tau028": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.28,
+          "seed": 0,
+          "manifest_sha256": "cecda53168943db5adaee7815d773ed8019b3cd06f659b4efb5b5966f74303b6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "4bb57d8d5b9538f9683d5546adf353990ffb9ba57c8147521b4148c35bbf576d"
+      },
+      "tau032": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.32,
+          "seed": 0,
+          "manifest_sha256": "cecda53168943db5adaee7815d773ed8019b3cd06f659b4efb5b5966f74303b6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "2ec3eca39b063f00033459aea352e7330c0bacce94933b932c125bb89f576b60"
+      },
+      "tau036": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.36,
+          "seed": 0,
+          "manifest_sha256": "cecda53168943db5adaee7815d773ed8019b3cd06f659b4efb5b5966f74303b6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "27536fe5952441e4257c6fe39ec1ae1397714f97a82a8479406a485934cb37fc"
+      },
+      "tau043": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.43,
+          "seed": 0,
+          "manifest_sha256": "cecda53168943db5adaee7815d773ed8019b3cd06f659b4efb5b5966f74303b6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "a8a0e8229ac5a6ec6b48e43ffd4391d8c9c74fe677928574c9018e46afca621d"
+      },
+      "tau058": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.58,
+          "seed": 0,
+          "manifest_sha256": "cecda53168943db5adaee7815d773ed8019b3cd06f659b4efb5b5966f74303b6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "25bc60949f81400715771067dc29f8a2fc3640cd619a4b345b03ac3f6aad29c8"
+      },
+      "tau080": {
+        "configuration": {
+          "kind": "gg",
+          "mode": "self",
+          "tau": 0.8,
+          "seed": 0,
+          "manifest_sha256": "cecda53168943db5adaee7815d773ed8019b3cd06f659b4efb5b5966f74303b6",
+          "source_sha256": {
+            "train600.py": "d5568ccb5b0fd5a4a6cb9695f0f1bc9498210f5811c269aaa866b7c3a641ee5e",
+            "fixed_y_300_data.py": "4694fa9c93aeed0b84b41cc037eb120a2172b23235cf0b1b781b7b373b72df35",
+            "noise_models.py": "ef842b892913c6f35e385ecb26bd74e0467673f6ffda322b9cf6e3bb275eb895",
+            "train_candidates.py": "be9fc2a0d9613010632bfb3804635829be6d2d8b4370477a73720a0fc0728156"
+          },
+          "train_images": 800,
+          "epochs": 600,
+          "batch_size": 4,
+          "crop": 512,
+          "lr_by_epoch": [
+            [
+              1,
+              200,
+              0.001
+            ],
+            [
+              201,
+              330,
+              0.0001
+            ],
+            [
+              331,
+              600,
+              1e-05
+            ]
+          ],
+          "optimizer": "Adam",
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.0,
+          "amp_dtype": "float16",
+          "grad_clip_norm": 5.0,
+          "gg_quadrature_order": 24,
+          "noise_parameters": {
+            "gamma": 0.25,
+            "sigma": 0.25,
+            "ell": 4
+          },
+          "physical_range": [
+            0.0,
+            1.0
+          ],
+          "architecture": "DnCNN-17 width 64, RGB",
+          "torch_version": "2.5.1",
+          "group": "gg_base",
+          "runner_sha256": "125e087a04f516c9b8742c26ab60063256e44d96c7627baaa85ee71be7768682",
+          "stage_sha256": "de7c60f72c2c79e2ca45cba7adc01f270bf2c99160ea41c32a200ca93764db72"
+        },
+        "weights_sha256": "3e844a8bf6cddb78aa5f25387d81f730ce69ce9218b70609d7e7dff1f75c95eb"
+      }
+    }
+  }
+}

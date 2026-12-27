@@ -1,0 +1,32 @@
+{
+  "gg_base": {
+    "torch": "2.5.1",
+    "manifest": "cecda53168943db5adaee7815d773ed8019b3cd06f659b4efb5b5966f74303b6",
+    "train_sha256": "a20e494a2e4de2108026ff9ba930b664b2726c36d1ee3c31cfc23742d1ca5bb1"
+  },
+  "gg_quarter": {
+    "torch": "2.5.1",
+    "manifest": "43561c741272ac7fb8f1af3c1c719edb463e648d717cb5fdddcfca338b51fa21",
+    "train_sha256": "a2e7bbde1b36bdb9ee28eb9ceb80b94420618fb113dad2321d701129afdc9360"
+  },
+  "gp_base": {
+    "torch": "2.4.0a0+f70bd71a48.nv24.06",
+    "manifest": "e26e44c58a8c2558455b02c46fc830066a1858cb71c2c40477d65310cd8f5db6",
+    "train_sha256": "de2be6b3ee107caa7393bfbb82c8b7f7caa02cc22cf2e8b7efc5b83a2df7a828"
+  },
+  "gp_quarter": {
+    "torch": "2.4.0a0+f70bd71a48.nv24.06",
+    "manifest": "c0843492490e4f382aa5d5f22fcc0ec2a1e2c6f11dece9a566ee0a5640a95c10",
+    "train_sha256": "c8c013f20aa6264bd713821f03fa2587fb5138f561a0ab46bf79f58450a94bf8"
+  },
+  "pg_base": {
+    "torch": "2.4.0a0+f70bd71a48.nv24.06",
+    "manifest": "8ab56c5339ced83b815e0f7b876b5982f65e2b1ecca727b1a16aaa9e60781b8e",
+    "train_sha256": "d5a892a0119198e152eb42c74d12a397d3a68fe29069cdebc2adf8c301deb318"
+  },
+  "pg_quarter": {
+    "torch": "2.4.0a0+f70bd71a48.nv24.06",
+    "manifest": "2992de8b52424bad9a5a4e767b91ef010f761c70f23d49fa7f90d5609a3e424c",
+    "train_sha256": "28e945a88d855278f156d13b16ef90829d1e60a4126507a33e5566113312ad73"
+  }
+}

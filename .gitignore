@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.npy
+*.zip
+!results/figures/Figure_1_Source.zip
+.venv/
+.env
+.DS_Store
+/figures/
+work/
